@@ -1,6 +1,6 @@
 # How to create a gui
 
-Gui creation is rather straightforwards. All Gui's get stored in `/plugins/GuiManager/guis`, Gui's may be placed directly in the `/guis` directory, or server administrators may make subfolders in `/guis` (EG: `/guis/help_guis`). To make a new Gui you simple create a new JSON file in that directory and continue scrolling on this page to see what contents go in it :)
+Gui creation is rather straightforwards. All Gui's get stored in `/plugins/GuiManager/guis`, Gui's may be placed directly in the `/guis` directory, or server administrators may make subfolders in `/guis` (EG: `/guis/help_guis`) to put Gui files in. To make a new Gui you simple create a new JSON file in that directory and continue scrolling on this page to see what contents go in it :)
 
 ## Step One: Required fields
 
