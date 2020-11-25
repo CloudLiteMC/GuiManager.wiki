@@ -11,9 +11,9 @@ When I set out to create CloudliteMC in mid 2020 I wanted a truly custom experie
 
 There is a few things you need to know before installing GuiManager:
 
-1. GuiManager relies on a external API for repeating methods, registering commands & events, however this is compiled into the plugin so that you don't have to have the API running as a plugin on your server! "K, why mention it then", Well when starting your server you might receive a warning similar to this: `[GuiManager] Loaded class net.cloudlite.api.commandapi.CloudliteCommand from {any word here} which is not a depend, softdepend or loadbefore of this plugin.`. However do not be alarmed! This is just because CloudliteAPI is not a running plugin on your server (And it never will be while, compiling the API with the plugin increases the jar file size by like 240Kb, but saves more resources for your server)!
-
-2. ***PlaceholderAPI Must be installed on your server for this plugin to load*** This is because every single Gui string (Yes, every single last string you see inside of a Gui including the title) is parsed through PlaceholderAPI 
+1. ***PlaceholderAPI Must be installed on your server for this plugin to load*** *Why?* 
+> * GuiManager parses every single string that goes into the guis through PlaceholderAPI
+> * GuiManager uses a API called Google Gson, this is for parsing JSON data. Instead of shading Gson into GuiManager again we take advantage of the Gson library shaded in PlaceholderAPI!
 
 Now that you know that, here is a simple guide:
 
