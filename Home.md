@@ -15,7 +15,7 @@ There is a few things you need to know before installing GuiManager:
 > * GuiManager parses every single string that goes into the guis through PlaceholderAPI
 > * GuiManager uses a API called Google Gson, this is for parsing JSON data. Instead of shading Gson into GuiManager again we take advantage of the Gson library shaded in PlaceholderAPI!
 
-2. All of GuiManager configuration (Except the plugins default configration file `config.yml`) are all in JSON. So you should try to get in touch with what JSON is and how to use it, however this plugins configuration is extremely simple and even beginners who never touched JSON before can learn it! If you want a good video on what JSON [here](https://google.com) you go!
+2. All of GuiManager configuration (Except the plugins default configration file `config.yml`) are all in JSON. So you should try to get in touch with what JSON is and how to use it, however this plugins configuration is extremely simple and even beginners who never touched JSON before can learn it! If you want a good video on what JSON [here](https://www.youtube.com/watch?v=iiADhChRriM) you go!
 
 Now that you know that, here is a simple guide:
 
