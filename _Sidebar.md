@@ -5,5 +5,5 @@
 1. *[config.yml](https://github.com/CloudliteMC/GuiManager/wiki)*
 
 ### **Gui Configuration**
-1. *[The Basics](https://github.com/CloudliteMC/GuiManager/wiki)*
+1. *[The Basics](https://github.com/CloudLiteMC/GuiManager/wiki/Basic-Gui-Configuration)*
 2. *[Item Configuration](https://github.com/CloudliteMC/GuiManager/wiki)*
