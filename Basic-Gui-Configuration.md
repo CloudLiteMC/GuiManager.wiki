@@ -21,5 +21,5 @@ Each Gui has a few required JSON Fields, here is what a GuiConfig with only the 
 
 ***If you are following this step by step, leave the `items` fields alone!***
 
-You may find all of these fields & additional fields [here](https://github.com/CloudLiteMC/GuiManager/wiki/Required-Gui-Fields-Explanation)
+You may find all of these fields & additional fields [here](https://github.com/CloudLiteMC/GuiManager/wiki/Gui-Fields-Explanation)
 
