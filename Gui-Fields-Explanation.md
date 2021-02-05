@@ -63,3 +63,15 @@ This value will set the InventoryType of your GUI, this is mainly untested but s
 ***This field is required to have at least one command name in it!***
 
 If you are confused by this, this is basically how you can open the gui, if you have the following example above, the command `/example` will open this gui!
+
+## openPermission Field
+
+```json
+{
+  "openPermission": "example.open"
+}
+```
+
+***This field is not required!***
+
+If a permission is specified, then the player will be forced to have that permission before openining the GUI
