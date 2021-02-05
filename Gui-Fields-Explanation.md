@@ -75,3 +75,31 @@ If you are confused by this, this is basically how you can open the gui, if you 
 ***This field is not required!***
 
 If a permission is specified, then the player will be forced to have that permission before openining the GUI
+
+## onInventoryOpenEvent Field
+
+```json
+{
+  "onInventoryOpenEvent": [
+    "playSound(ENTITY_SKELETON_HURT)"
+  ]
+}
+```
+
+***This field is not required***
+
+Any actions you want to run when this inventory is opened is available here! If you want a list of available actions [Click Here](https://github.com/CloudLiteMC/GuiManager/wiki/Gui-Fields-Explanation)
+
+## onInventoryCloseEvent Field
+
+```json
+{
+  "onInventoryCloseEvent": [
+    "playSound(ENTITY_SKELETON_HURT)"
+  ]
+}
+```
+
+***This field is not required***
+
+Any actions you want to run when this inventory gets closed is available here! If you want a list of available actions [Click Here](https://github.com/CloudLiteMC/GuiManager/wiki/Gui-Fields-Explanation)
